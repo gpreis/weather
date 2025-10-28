@@ -48,7 +48,7 @@ end
 
 # Tailwind CSS integration for Ruby
 gem "tailwindcss-ruby", "~> 4.1"
-gem "tailwindcss-rails", "~> 4.3"
+gem "tailwindcss-rails", "~> 4.4"
 
 # Geocoding library, to facilitate location lookups and get zip codes and coordinates from address query
 gem "geocoder", "~> 1.8"
