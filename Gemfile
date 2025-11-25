@@ -56,7 +56,7 @@ gem "geocoder", "~> 1.8"
 # HTTP client, to facilitate Weather API calls
 gem "faraday", "~> 2.14"
 gem "faraday-retry", "~> 2.3"
-gem "connection_pool", "~> 2.4"
+gem "connection_pool", "~> 2.5"
 
 # Redis with hiredis for better performance for caching
 gem "redis", "~> 5.4"
